@@ -6,12 +6,10 @@ Y = numarul de litere din (toate) numele studentului (inclusiv cratime)
 Y = nr(Geoanca) = 7
 '''
 
-
-#from tkinter import * #facem gui frumos pentru problema
 import employee
 
 class Manager(employee.Employee):
-    mgr_count = 0;  #contor de obiecte create
+    mgr_count = 0  #contor de obiecte create
 
     def __init__(self, name, salary, tasks, position, department):
         super().__init__(name, salary)
@@ -39,3 +37,5 @@ def problema1_main():
 
     bisculescu = employee.Employee("Popescu","4000")
     employee.Employee.display_employee(bisculescu)
+
+    employee.Employee.display_employee(employee.emp1)
